@@ -1,0 +1,44 @@
+div {
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*El que tenga el z-index mayor va mas adelate y el menor va atras y la opacidad es como de transparente es*/
+#caja1 {
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    background-color: LightSkyBlue;
+    border: 2px solid DodgerBlue;
+    z-index: 1;
+    opacity: 0.8;
+    text-align: center;
+}
+
+/* Caja 2 */
+#caja2 {
+    position: absolute;
+    top: 60px;
+    left: 60px;
+    background-color: LightGreen;
+    border: 2px dotted Green;
+    z-index: 3;
+    opacity: 0.7;
+}
+
+/* Caja 3 */
+#caja3 {
+    position: absolute;
+    top: 80px;
+    left: 80px;
+    background-color: LightSalmon;
+    border: 2px double DarkOrange;
+    z-index: 2;
+    opacity: 0.6;
+}

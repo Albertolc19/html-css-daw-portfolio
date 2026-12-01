@@ -1,0 +1,61 @@
+/* Contenedor principal: sirve de referencia para los elementos absolutos. */
+#contenedor-principal {
+    width: 80vw;
+    height: 800px;
+    position: relative;
+    background-color: #f0f0f0;
+    border: 2px solid #333;
+    margin: 20px auto;
+}
+
+/* Static: mantiene su posición normal en el documento. */
+.estatico {
+    width: 150px;
+    height: 150px;
+    position: static;
+    background-color: #e3e3e3;
+    border: 1px solid #999;
+}
+
+/* Relative: se desplaza respecto a su posición original. */
+.relativo {
+    width: 150px;
+    height: 150px;
+    position: relative;
+    top: 20px;
+    left: 20px;
+    background-color: #c4e3f3;
+    border: 1px solid #3399cc;
+}
+
+/* Absolute: se posiciona respecto al contenedor posicionado. */
+.absoluto {
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    background-color: #e3c4f3;
+    border: 1px solid #cc33ff;
+}
+
+/* Fixed: permanece fijo respecto a la ventana del navegador. */
+.fijo {
+    width: 150px;
+    height: 150px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #f3e3c4;
+    border: 1px solid #ff9933;
+}
+
+/* Sticky: se queda pegado al llegar a la posición indicada al hacer scroll. */
+.pegajoso {
+    width: 150px;
+    height: 150px;
+    position: sticky;
+    top: 10px;
+    background-color: #d4f3c4;
+    border: 1px solid #66cc33;
+}

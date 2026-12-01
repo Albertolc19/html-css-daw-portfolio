@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div id="formulario-contenedor">
+
+        <h1>Formulario de contacto</h1>
+
+        <form>
+
+            <!-- Campo nombre -->
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <!-- Campo email -->
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <!-- Área de comentarios -->
+            <label for="comentarios">Comentarios:</label>
+            <textarea id="comentarios" name="comentarios"
+            placeholder="Escriba aquí su comentario..."></textarea>
+
+            <!-- Contenedor de botones -->
+            <div id="botones-contenedor">
+
+                <button type="submit" id="enviar-boton">
+                    Enviar
+                </button>
+
+                <button type="reset" id="cancelar-boton">
+                    Cancelar
+                </button>
+
+                <a href="#mas-informacion" id="informacion-boton">
+                    Más información
+                </a>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectores CSS</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Encabezado principal -->
+    <h1 id="encabezado-principal">Encabezado Principal</h1>
+
+    <!-- Párrafo fuera de un div -->
+    <p>Este es un párrafo genérico fuera de un div. Aplica el estilo de párrafo general.</p>
+
+    <!-- Subtítulo 1 -->
+    <h2>Subtítulo 1</h2>
+
+    <div>
+        <p>Este es un párrafo dentro de un div. Aplica el color del selector descendente.</p>
+        <p>Otro párrafo dentro del mismo div, usando el mismo estilo descendente.</p>
+    </div>
+
+    <!-- Subtítulo 2 -->
+    <h2>Subtítulo 2</h2>
+
+    <div>
+        <p>Este es un párrafo hijo directo de un div, que debe tener un color distinto al descendente.</p>
+        <p>Otro párrafo hijo directo de un div.</p>
+        <p class="texto-destacado">Este párrafo utiliza la clase 'texto-destacado' para resaltarlo en negrita y en otro color.</p>
+    </div>
+
+    <!-- Subtítulo 3 -->
+    <h2>Subtítulo 3</h2>
+
+    <p>Este es el primer párrafo que sigue a un h2, aplicando el estilo de selector consecutivo.</p>
+    <p>Este es el segundo párrafo que sigue a un h2. Aplica el estilo de párrafo general.</p>
+    
+    <div>
+        <h2>Subtítulo 4 dentro de un div</h2>
+        <p>Este es un párrafo hermano de un h2 dentro del mismo div.</p>
+        <p>Otro párrafo hermano de un h2 en el mismo div.</p>
+    </div>
+
+    <h2>Subtítulo 5</h2>
+
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="nombre">
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email">
+
+</body>
+</html>

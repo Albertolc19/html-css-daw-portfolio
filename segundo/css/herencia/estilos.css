@@ -1,0 +1,75 @@
+
+/* APARTADO 2: Herencia en el body */
+/* El color y la fuente se heredan automáticamente */
+
+body {
+    color: DarkBlue;
+    font-family: Arial, sans-serif;
+    border: 2px solid black;
+    padding: 15px;
+}
+
+/* APARTADO 3: Estilos de los encabezados */
+
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+/* APARTADO 4: Estilos generales de los párrafos */
+/* Este color sustituye al color heredado del body */
+
+p {
+    color: Blue;
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+/* APARTADO 5: Selector de clase */
+/* La clase tiene más especificidad que el selector p */
+
+.destacado {
+    color: Red;
+}
+
+/* APARTADO 6: Selector de ID */
+/* El ID tiene más especificidad que una clase o un elemento */
+
+#importante {
+    color: Green;
+}
+
+/* APARTADO 7: Uso de !important */
+/* Tiene prioridad sobre las declaraciones normales,
+   incluso cuando utilizan un selector ID */
+
+p {
+    color: Purple !important;
+}
+
+/* APARTADO 8: Herencia en span y enlaces */
+/* Heredan el color calculado de su párrafo padre */
+
+span, a {
+    color: inherit;
+}
+
+/* APARTADO 9: Herencia de propiedades no heredables */
+/* El borde normalmente no se hereda.
+   Con inherit obligamos a los párrafos a utilizar
+   el mismo borde que tiene el body */
+
+p {
+    border: inherit;
+}
+
+/* APARTADO 10: Valor initial */
+/* Recupera el valor inicial de CSS para el color.
+   Se utiliza !important para superar la regla p anterior */
+
+#reiniciado {
+    color: initial !important;
+}

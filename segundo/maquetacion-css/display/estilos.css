@@ -1,0 +1,79 @@
+
+/* Configuración general */
+body {
+    margin: 8px;
+    font-family: "Times New Roman", serif;
+}
+
+/* Título principal */
+h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+/* APARTADO 1: DISPLAY BLOCK */
+
+/* Cada elemento ocupa una línea completa.
+   Tiene un ancho del 100% y un margen vertical de 10px. */
+.block-element {
+    display: block;
+    width: 100%;
+    background-color: lightblue;
+    margin: 10px 0;
+}
+
+
+/* APARTADO 2: DISPLAY INLINE */
+
+/* Los elementos aparecen en la misma línea.
+   No permiten establecer ancho y alto personalizados.
+   El margen derecho los separa horizontalmente. */
+.inline-element {
+    display: inline;
+    background-color: lightyellow;
+    margin-right: 5px;
+}
+
+
+/* APARTADO 3: DISPLAY INLINE-BLOCK */
+
+/* Los elementos aparecen en la misma línea,
+   pero permiten establecer ancho y alto.
+   Cada uno tiene un margen derecho de 5px. */
+.inline-block-element {
+    display: inline-block;
+    width: 170px;
+    height: 50px;
+    background-color: lightcoral;
+    margin-right: 5px;
+}
+
+
+/* APARTADO 4: POSITION ABSOLUTE */
+
+/* Se posiciona respecto al viewport porque no hay
+   ningún antecesor posicionado.
+   Se coloca a 70px de arriba y 150px de la izquierda. */
+.absolute-element {
+    display: block;
+    position: absolute;
+    top: 70px;
+    left: 150px;
+    width: 200px;
+    background-color: paleTurquoise;
+}
+
+
+/* APARTADO 4: POSITION RELATIVE */
+
+/* Permanece en el flujo normal, pero se desplaza
+   10px hacia abajo y 15px hacia la derecha.
+   Conserva su espacio original. */
+.relative-element {
+    display: inline-block;
+    position: relative;
+    top: 10px;
+    left: 15px;
+    background-color: lightpink;
+    padding: 5px;
+}

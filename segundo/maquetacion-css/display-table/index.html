@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        Construcción de una estructura tabular mediante display: table en CSS</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <div id="table-container">
+        <!--Le ponemos un id personalizado indicando que es el titulo de la tabla y en el css le cambio el tamaño y color y lo posiciono en la parte superior de la tabla entrado-->
+        <div id="table-caption">Título de la Tabla</div>
+        <!--Creamos un contenedor con una clase que identifique que es la tabla inicial y lo rellenamos con otro conenedor que hace de tabla con su identificador y dentro metemos 3 contenedores que usamos de celdas donde metemos los datos a mostar en cada celda de la linea-->
+        <div id="table-header-group">
+            <div class="table-row">
+                <div class="table-cell">Encabezado 1</div>
+                <div class="table-cell">Encabezado 2</div>
+                <div class="table-cell">Encabezado 3</div>
+            </div>
+        </div>
+        <!--Estos son iguales pero sin el identificador extra ya que son filas normales con un contenedopr con un identificador de una fila y 3 conenedores que sirven de celdas-->
+        <div class="table-row">
+            <div class="table-cell">Celda 1</div>
+            <div class="table-cell">Celda 2</div>
+            <div class="table-cell">Celda 3</div>
+        </div>
+        <!--igual-->
+        <div class="table-row" id="par">
+            <div class="table-cell">Celda 4</div>
+            <div class="table-cell">Celda 5</div>
+            <div class="table-cell">Celda 6</div>
+        </div>
+        <!--igual-->
+        <div class="table-row">
+            <div class="table-cell">Celda 7</div>
+            <div class="table-cell">Celda 8</div>
+            <div class="table-cell">Celda 9</div>
+        </div>
+        <!--igual-->
+        <div class="table-row" id="par">
+            <div class="table-cell">Celda 10</div>
+            <div class="table-cell">Celda 11</div>
+            <div class="table-cell">Celda 12</div>
+        </div>
+        <!--igual-->
+        <div class="table-row">
+            <div class="table-cell">Celda 13</div>
+            <div class="table-cell">Celda 14</div>
+            <div class="table-cell">Celda 15</div>
+        </div>
+        <!--Creamos un contenedor con una clase que identifique que es la tabla final el pie y lo rellenamos con otro conenedor que hace de tabla con su identificador y dentro metemos 3 contenedores que usamos de celdas donde metemos los datos a mostar en cada celda de la linea-->
+        <div id="table-footer-group">
+            <div class="table-row">
+                <div class="table-cell">Pie 1</div>
+                <div class="table-cell">Pie 2</div>
+                <div class="table-cell">Pie 3</div>
+            </div>
+        </div>
+    </div>
+    <!--El resto en el div-->
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Concert+One&family=Lora:ital,wght@0,400..700;1,400..700&family=Oswald:wght@200..700&family=Pacifico&family=Quicksand:wght@300..700&display=swap');
+#cartel{
+    width: 80%;
+    align-items: center;
+    padding: 20px;
+    background-color: #f4f4f4;
+    border: 2px solid #ddd;
+}
+#titulo{
+font-family: 'Pacifico', cursive;
+font-size: 2.5em;
+font-weight: bold;
+text-align: center;
+text-transform: uppercase;
+text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+letter-spacing: 2px;
+}
+#subtitulo{
+font-family: 'Oswald', sans-serif;
+font-size: 1.8em;
+font-weight: bold;
+text-align: center;
+letter-spacing: 1px;
+}
+#descripcion{
+font-family: 'Concert One', sans-serif;
+font-size: 1.2em;
+line-height: 1.5;
+text-indent: 20px;
+overflow-wrap: break-word;
+}
+#informacion-adicional{
+font-family: 'Lora', serif;
+font-size: 1.1em; 
+word-spacing: 5px; 
+}
+#pie{
+font-family: 'Quicksand', sans-serif;
+font-size: 0.9em;
+text-align: center;
+text-decoration: underline;
+}

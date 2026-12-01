@@ -1,0 +1,87 @@
+
+/* APARTADO 1: Selector universal */
+/* Elimina los márgenes y rellenos predeterminados
+   y establece box-sizing en todos los elementos */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* APARTADO 2: Selectores de tipo */
+/* Estilos generales para todos los párrafos */
+
+p {
+    font-size: 16px;
+    color: DimGray;
+}
+
+/* Estilos generales para los encabezados */
+
+h1, h2 {
+    color: Purple;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* APARTADO 3: Selector de clase */
+/* Resalta el texto en negrita y rojo */
+
+.texto-destacado {
+    font-weight: bold;
+    color: Red;
+}
+
+/* APARTADO 4: Selector de identificador */
+/* Estilo único para el encabezado principal */
+
+#encabezado-principal {
+    font-size: 24px;
+    text-align: center;
+    color: Green;
+}
+
+/* APARTADO 5: Selector descendente */
+/* Selecciona todos los párrafos que estén dentro de un div */
+
+div p {
+    color: Blue;
+}
+
+/* APARTADO 6: Selector de hijo directo */
+/* Selecciona únicamente los párrafos hijos directos de un div */
+
+div > p {
+    color: DarkOrange;
+}
+
+/* APARTADO 7: Selector consecutivo */
+/* Selecciona el primer párrafo que aparece inmediatamente
+   después de un h2 */
+
+h2 + p {
+    color: LimeGreen;
+}
+
+/* APARTADO 8: Selector de hermanos */
+/* Selecciona todos los párrafos hermanos que aparecen
+   después de un h2 dentro del mismo div */
+
+div h2 ~ p {
+    color: DarkTurquoise;
+}
+
+/* APARTADO 9: Selectores de atributo */
+/* Fondo amarillo claro para los campos de tipo text */
+
+input[type="text"] {
+    background-color: LightYellow;
+}
+
+/* Borde rojo para los campos cuyo name sea email */
+
+input[name="email"] {
+    border: 1px solid Red;
+    background-color: LightYellow;
+}

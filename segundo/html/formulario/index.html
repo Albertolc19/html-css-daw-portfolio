@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creación de un Formulario en HTML</title>
+</head>
+
+<body>
+    <h1 style="text-align: center;">BIENVENIDXS</h1>
+    <h2 style="text-align: center;">A este sitio web de prueba de formularios</h2>
+    <hr>
+    <h3>Alta de nuevo estudiante:</h3>
+    <form action=".\alta_estudiante.php" method="post">
+        <label for="name"><b>Nombre:</b></label>
+        <br>
+        <input type="text" placeholder="Nombre" required />
+        <br><br>
+        <label for="mail"><b>Apellidos:</b></label>
+        <br>
+        <input type="email" placeholder="Apellidos" required />
+        <br><br>
+        <fieldset>
+            <legend><b>Turno</b></legend>
+            <label><input type="radio" name="turno"/>Turno diurno </label>
+            <br><br>
+            <label><input type="radio" name="turno"/>Turno vespertino</label>
+            <br><br>
+            <label><input type="radio" name="turno"/>Turno nocturno</label>
+        </fieldset>
+        <br>
+        <label for="Instituto"><b>Instituto</b></label><br>
+        <select name="pais">
+            <option value="BQ">IES Bernaldo de Quirós (Mieres)</option>
+            <option value="N1">IES Número 1 (Gijón)</option>
+            <option value="DF">IES Dr Fleming (Oviedo)</option>
+        </select>
+        <br><br>
+        <fieldset>
+            <legend><b>Ciclos formativos</b></legend>
+            <label><input type="checkbox" name="ciclo">Desarrollo de Aplicaciones Web (DAW)</label>
+            <br><br>
+            <label><input type="checkbox" name="ciclo">Administración de Sistemas Informáticos en Red (ASIR)</label>
+        </fieldset>
+        <br><br>
+        <p><b>Adjunta el fichero con tu DNI</b><br>Formatos aceptados: PDF, JPG o PNG.</p>
+        <input type="file" name="documento" accept=".pdf,.jpg,.png">
+        <br><br>
+        <hr>
+        <div style="text-align: center;">
+            <input type="submit" value="Guardar estudantes" />
+        </div>
+    </form>
+</body>
+
+</html>

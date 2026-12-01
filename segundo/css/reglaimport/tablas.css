@@ -1,0 +1,12 @@
+table,td,th{
+    border: 2px solid green ;
+    border-collapse: collapse;
+}
+table,th{
+    background-color: red;
+    border-collapse: collapse;
+}
+table,td,th{
+    padding: 10px;
+    font-size: 20px;
+}

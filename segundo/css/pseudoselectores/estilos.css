@@ -1,0 +1,166 @@
+
+
+/* 1. Selector universal */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Configuración general */
+body {
+    background-color: #f5f5f5;
+    font-family: "Times New Roman", serif;
+}
+
+main {
+    width: 92%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+}
+
+/* 2. Encabezado principal */
+header h1:only-of-type {
+    color: DarkOrange;
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+/* 3. Lista */
+ul {
+    padding-left: 48px;
+    margin-bottom: 20px;
+}
+
+li {
+    font-size: 18px;
+}
+
+li:nth-child(3) {
+    color: Purple;
+}
+
+li:first-child {
+    font-size: 28px;
+}
+
+li:nth-last-child(1) {
+    color: DarkTurquoise;
+}
+
+/* Tabla de datos */
+table {
+    border-collapse: collapse;
+    font-size: 10px;
+    margin-bottom: 20px;
+}
+
+/* Espaciado de las celdas */
+td {
+    padding: 1px 3px;
+}
+
+/* Filas pares */
+tr:nth-child(even) {
+    background-color: White;
+}
+
+/* Filas impares */
+tr:nth-child(odd) {
+    background-color: LightGray;
+}
+
+/* 5. Párrafo hijo único */
+#hijo-unico p:only-child {
+    background-color: LightYellow;
+}
+
+/* 6. Párrafos */
+#seccion-parrafos p:first-of-type {
+    color: Blue;
+}
+
+#seccion-parrafos p:last-of-type {
+    text-decoration: underline;
+}
+
+#seccion-parrafos p:not(.destacado) {
+    font-style: italic;
+}
+
+/* 7. Contenedor vacío */
+#vacio:empty {
+    background-color: Yellow;
+    height: 58px;
+    margin: 20px 0;
+}
+
+/* 8. Pseudoelementos */
+p::before {
+    content: "Nota: ";
+    font-weight: bold;
+}
+
+p::first-line {
+    color: Brown;
+    font-size: 22px;
+}
+
+p::first-letter {
+    font-size: 42px;
+    font-weight: bold;
+    color: DarkBlue;
+    float: left;
+    margin-right: 3px;
+}
+
+/* 9. Subtítulos */
+#subtitulos {
+    margin-top: 10px;
+}
+
+#subtitulos h2 {
+    font-size: 26px;
+    margin: 25px 0;
+}
+
+#subtitulos h2:nth-of-type(2n) {
+    background-color: LightBlue;
+}
+
+/* 10. Contenedor y selectores de hermanos */
+#contenedor {
+    margin-top: 25px;
+}
+
+#contenedor h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+#contenedor h3 + p {
+    color: Green;
+}
+
+#contenedor p ~ p {
+    color: Red;
+}
+
+/* 11. Selectores de atributos */
+#formulario {
+    margin-top: 15px;
+}
+
+input {
+    width: 200px;
+    font-size: 14px;
+}
+
+input[name^="usu"] {
+    border: 1px solid DarkGreen;
+}
+
+input[placeholder$="electrónico"] {
+    background-color: LightGreen;
+}

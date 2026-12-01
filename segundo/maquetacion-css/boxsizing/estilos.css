@@ -1,0 +1,49 @@
+/* Estilos generales para los tres div */
+.caja {
+    width: 200px;
+    height: 200px;
+    padding: 20px;
+    border: 10px solid;
+    line-height: 160px;
+    text-align: center;
+}
+
+/* CAJA 1: content-box */
+#caja1 {
+    border: 10px solid black;
+    background-color: lightcoral;
+    box-sizing: content-box;
+
+    /*
+    Con content-box, los 200px de ancho y alto
+    corresponden solamente al contenido.
+    El padding y el borde se suman al tamaño total.
+    */
+}
+
+/* CAJA 2: border-box */
+#caja2 {
+    border: 10px dashed darkblue;
+    background-color: lightblue;
+    box-sizing: border-box;
+
+    /*
+    Con border-box, los 200px incluyen el contenido,
+    el padding y el borde.
+    El tamaño exterior se mantiene en 200 x 200px.
+    El espacio disponible para el contenido es menor.
+    */
+}
+
+/* CAJA 3: sin box-sizing */
+#caja3 {
+    border: 10px dotted green;
+    background-color: lightgreen;
+
+    /*
+    Al no especificar box-sizing, se utiliza content-box
+    por defecto.
+    Por tanto, el padding y el borde se suman al ancho
+    y al alto.
+    */
+}

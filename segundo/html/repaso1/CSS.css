@@ -1,0 +1,35 @@
+#imagen {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border: 5px solid rgb(0, 0, 0);
+}
+
+table,
+th {
+    background-color: rgb(255, 0, 0);
+}
+
+table,
+th,
+td {
+    border-collapse: collapse;
+    border: 2px solid rgb(0, 0, 0);
+}
+
+form,
+label {
+    border: 2px black;
+    border-radius: 15px
+}
+#boton2 {
+    background-color: rgb(255, 0, 0);
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+#boton2:hover {
+    background-color: rgb(0, 204, 255);
+}

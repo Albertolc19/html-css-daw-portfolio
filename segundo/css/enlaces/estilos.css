@@ -1,0 +1,51 @@
+
+/* Barra de navegación */
+body {
+    background-color: #f8f9fa;
+}
+
+ul {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+    background-color: white;
+    width: 500px;
+    margin: 20px auto;
+    padding: 0;
+}
+
+a {
+    padding: 10px 15px;
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+    display: inline-block;
+    transition: background-color 0.3s, color 0.3s;
+    text-decoration: none;
+}
+/* Enlaces no visitados y visitados */
+a:link, a:visited {
+    color: #333;
+}
+
+/* Cuando pasamos el ratón por encima */
+a:hover {
+    background-color: #007bff;
+    color: #fff;
+    transition: 0.3s;
+    border: 
+}
+
+/* Cuando seleccionamos el enlace con el teclado */
+a:focus {
+    outline: 2px dotted #333;
+}
+
+/* Cuando hacemos clic en el enlace */
+a:active {
+    background-color: #0056b3;
+    color: #fff;
+}
+
+/* Estilos generales de los enlaces */
+

@@ -1,0 +1,48 @@
+/*Leo hacemos mas compacto y lo convertimos en una tabla flexible*/
+#table-container {
+    display: table;
+    width: 100%;
+    border-collapse: collapse;
+}
+/*Covertimos los div en filas*/
+.table-row {
+    display: table-row;
+}
+/*Ponemos color a las ileras que queremos*/
+#par{
+ background-color: #f3f3f3;
+}
+/*Convertimos en celdas los div y le ponemos estilos de bordes, espacio interior...*/
+.table-cell {
+    display: table-cell;
+    padding: 10px;
+    border: 1px solid black;
+    text-align: center;
+}
+/*covierte en encabezado el div y le da color de fondo*/
+#table-header-group {
+    display: table-header-group;
+    background-color: #333;
+}
+/*le damos estilos a las celdas hijas*/
+#table-header-group .table-cell {
+    color: white;
+    font-weight: bold;
+}
+/*covierte en pie de tabla el div y le da color de fondo*/
+#table-footer-group {
+    display: table-footer-group;
+    background-color: #e3e3e3;
+}
+/*Le pone color a la leta de las celdas hijas*/
+#table-footer-group .table-cell {
+    font-weight: bold;
+}
+/*posiciona el titulo en la parte superior y lo destaca cambiando sus estilos.(tamaño,color...)*/
+#table-caption {
+    display: table-caption;
+    caption-side: top;
+    font-size: 1.5em;
+    text-align: center;
+    padding: 5px;
+}
